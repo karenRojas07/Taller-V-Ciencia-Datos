@@ -3,6 +3,7 @@
 Mapa de Decisión Logística y Simulador de SLA sobre la base `ecommerce_taller` (MongoDB Atlas).
 Taller V de la Especialización en Ciencia de Datos: *Proyectos de decisión con aprendizaje no supervisado y MongoDB*.
 
+
 ## Enlaces
 
 | Entregable | Enlace |
@@ -10,6 +11,14 @@ Taller V de la Especialización en Ciencia de Datos: *Proyectos de decisión con
 | Repositorio colaborativo (GitHub) | https://github.com/karenRojas07/Taller-V-Ciencia-Datos |
 | Informe HTML (GitHub Pages) | https://karenrojas07.github.io/Taller-V-Ciencia-Datos/Taller_V_Grupo_5_Logistica_SLA.html |
 | App de Streamlit | https://taller-v-ciencia-datos-97hjnyzn5lduymbo5lepqu.streamlit.app/ |
+
+## Integrantes del Grupo 5
+
+| Integrante | Rol |
+|---|---|
+| Nelson Guerrero | Estudiante |
+| Edward Bonilla | Estudiante |
+| Karen Rojas | Estudiante |
 
 ## 1. Problema de negocio
 
