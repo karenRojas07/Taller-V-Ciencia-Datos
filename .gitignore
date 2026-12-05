@@ -1,0 +1,11 @@
+# Credenciales: nunca al repositorio
+.env
+.streamlit/secrets.toml
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Exportación cruda de mongosh (se usa ordenes_planas.json, ya limpio)
+salida.json
